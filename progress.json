@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:26:11.567Z",
+  "generated_at": "2026-12-05T16:29:01.836Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -346,6 +346,19 @@
       "path": "intuition/who-did-better-who-did-better",
       "first_solved_at": "2026-12-05T16:26:11.370Z",
       "last_pushed_at": "2026-12-05T16:26:11.370Z",
+      "language": "python",
+      "lines": 9
+    },
+    "intuition:match-score": {
+      "kind": "intuition",
+      "id": "match-score",
+      "title": "Match score",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/match-score",
+      "path": "intuition/match-score-match-score",
+      "first_solved_at": "2026-12-05T16:29:01.669Z",
+      "last_pushed_at": "2026-12-05T16:29:01.669Z",
       "language": "python",
       "lines": 9
     }
