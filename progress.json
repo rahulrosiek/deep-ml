@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:10:42.572Z",
+  "generated_at": "2026-12-05T15:15:01.859Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -270,6 +270,19 @@
       "last_pushed_at": "2026-12-05T15:10:42.312Z",
       "language": "python",
       "lines": 10
+    },
+    "intuition:grade-calculator": {
+      "kind": "intuition",
+      "id": "grade-calculator",
+      "title": "Grade calculator",
+      "difficulty": "easy",
+      "category": "What’s typical",
+      "url": "https://www.deep-ml.com/intuition/grade-calculator",
+      "path": "intuition/grade-calculator-grade-calculator",
+      "first_solved_at": "2026-12-05T15:15:01.630Z",
+      "last_pushed_at": "2026-12-05T15:15:01.630Z",
+      "language": "python",
+      "lines": 6
     }
   }
 }
