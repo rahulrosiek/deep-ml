@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T16:07:28.701Z",
+  "generated_at": "2026-12-05T16:26:11.567Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -335,6 +335,19 @@
       "last_pushed_at": "2026-12-05T16:07:28.500Z",
       "language": "python",
       "lines": 8
+    },
+    "intuition:who-did-better": {
+      "kind": "intuition",
+      "id": "who-did-better",
+      "title": "Who did better?",
+      "difficulty": "easy",
+      "category": "How far apart",
+      "url": "https://www.deep-ml.com/intuition/who-did-better",
+      "path": "intuition/who-did-better-who-did-better",
+      "first_solved_at": "2026-12-05T16:26:11.370Z",
+      "last_pushed_at": "2026-12-05T16:26:11.370Z",
+      "language": "python",
+      "lines": 9
     }
   }
 }
